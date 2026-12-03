@@ -1,0 +1,2020 @@
+{
+  "id": "aa0ea3e2-5729-4d50-956e-26fc02b13d9e",
+  "revision": 0,
+  "last_node_id": 345,
+  "last_link_id": 21018,
+  "nodes": [
+    {
+      "id": 49,
+      "type": "LoadImage",
+      "pos": [
+        297.1955683484066,
+        4420.041929784368
+      ],
+      "size": [
+        349.7875828153815,
+        574.2855679256872
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            229,
+            21017
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "pobrete.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "pobrete.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 80,
+      "type": "4522b5d6-7f71-4b60-8fab-1e6ffbd5f1c1",
+      "pos": [
+        650,
+        4420
+      ],
+      "size": [
+        275.8697265625,
+        573.0082206391062
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 229
+        },
+        {
+          "label": "image_2",
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_3",
+          "name": "images.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_4",
+          "name": "images.image_4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_5",
+          "name": "images.image_5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_6",
+          "name": "images.image_6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_7",
+          "name": "images.image_7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "image_8",
+          "name": "images.image_8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "width",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        },
+        {
+          "label": "height",
+          "name": "value_1",
+          "type": "INT",
+          "widget": {
+            "name": "value_1"
+          },
+          "link": null
+        },
+        {
+          "label": "model_attention_backend",
+          "name": "attention_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "attention_1"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            21010
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "previewExposures": [],
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "prompt": true,
+            "value": true,
+            "value_1": true,
+            "attention_1": true
+          },
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Keep the 2D cartoon cat character—preserving its exact linework, orange-and-white fur, glowing blue eyes, circuit-patterned visor goggles, blue-and-orange glowing headphones, black outfit with the \"POBREIA\" chest text, and orange tail in its original 2D illustration style—standing behind a sleek illuminated DJ controller console and turntables on a massive concert stage. Surround the 2D character with a hyper-realistic, high-energy live music festival scene featuring giant LED stage screens, sweeping colored laser beams, stage spotlights, rising CO2 smoke plumes, confetti, and a packed cheering crowd silhouetted in front of the stage with shallow depth of field. Keep the 2D cat crisp in its original 2D artwork style while integrating it naturally behind the DJ booth with realistic stage lighting spill around the console and background.",
+        864,
+        864,
+        986556522040720,
+        "simple",
+        12,
+        "ming-image-0.2-design-W6A8.safetensors",
+        "ming_image_vae_bf16.safetensors",
+        "qwen_image",
+        "comfy kitchen attention"
+      ],
+      "widgets_values_named": {
+        "prompt": "Keep the 2D cartoon cat character—preserving its exact linework, orange-and-white fur, glowing blue eyes, circuit-patterned visor goggles, blue-and-orange glowing headphones, black outfit with the \"POBREIA\" chest text, and orange tail in its original 2D illustration style—standing behind a sleek illuminated DJ controller console and turntables on a massive concert stage. Surround the 2D character with a hyper-realistic, high-energy live music festival scene featuring giant LED stage screens, sweeping colored laser beams, stage spotlights, rising CO2 smoke plumes, confetti, and a packed cheering crowd silhouetted in front of the stage with shallow depth of field. Keep the 2D cat crisp in its original 2D artwork style while integrating it naturally behind the DJ booth with realistic stage lighting spill around the console and background.",
+        "value": 864,
+        "value_1": 864,
+        "noise_seed": 986556522040720,
+        "scheduler": "simple",
+        "steps": 12,
+        "unet_name": "ming-image-0.2-design-W6A8.safetensors",
+        "vae_name": "ming_image_vae_bf16.safetensors",
+        "type": "qwen_image",
+        "attention_1": "comfy kitchen attention"
+      }
+    },
+    {
+      "id": 101,
+      "type": "MarkdownNote",
+      "pos": [
+        -1070,
+        6170
+      ],
+      "size": [
+        380,
+        160
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "If you can't find the editor on the node canvas, please make sure you have enabled Nodes 2.0 to see the editor\n"
+      ],
+      "widgets_values_named": {
+        "text": "If you can't find the editor on the node canvas, please make sure you have enabled Nodes 2.0 to see the editor\n"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 344,
+      "type": "SaveImageAdvanced",
+      "pos": [
+        810.5395806297387,
+        5280.17938417023
+      ],
+      "size": [
+        630,
+        117
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 21010
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            21018
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.0",
+        "Node name for S&R": "SaveImageAdvanced",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Ming_Image",
+        "png",
+        "8-bit",
+        "sRGB",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "Ming_Image",
+        "format": "png",
+        "format.bit_depth": "8-bit",
+        "format.input_color_space": "sRGB",
+        "format.channels": "auto"
+      }
+    },
+    {
+      "id": 345,
+      "type": "EsesImageCompare",
+      "pos": [
+        927.8008698738946,
+        4419.845871869169
+      ],
+      "size": [
+        363.8735984758714,
+        573.77598371987
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image_a",
+          "type": "IMAGE",
+          "link": 21017
+        },
+        {
+          "name": "image_b",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 21018
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image_a",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "diff_mask",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "quasiblob/ComfyUI-EsesImageCompare",
+        "ver": "96ff0d55789c9c10affb6ad93ae62aec24b485c7",
+        "compare_axis": "horizontal",
+        "Node name for S&R": "EsesImageCompare",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "normal",
+        ""
+      ],
+      "widgets_values_named": {
+        "Blend Mode": "normal",
+        "compare_controls": ""
+      },
+      "isManuallyResized": true,
+      "slider_pos": 0,
+      "compare_axis": "horizontal",
+      "extensions": {
+        "isManuallyResized": true,
+        "slider_pos": 0,
+        "compare_axis": "horizontal"
+      }
+    }
+  ],
+  "links": [
+    [
+      229,
+      49,
+      0,
+      80,
+      0,
+      "IMAGE"
+    ],
+    [
+      21017,
+      49,
+      0,
+      345,
+      0,
+      "IMAGE"
+    ],
+    [
+      21018,
+      344,
+      0,
+      345,
+      1,
+      "IMAGE"
+    ],
+    [
+      21010,
+      80,
+      0,
+      344,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "4522b5d6-7f71-4b60-8fab-1e6ffbd5f1c1",
+        "version": 1,
+        "state": {
+          "lastGroupId": 16,
+          "lastNodeId": 345,
+          "lastLinkId": 21018,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Image Edit (Ming Image 0.2 Design)",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -1870,
+            4270,
+            192.791015625,
+            408
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            1080,
+            4391,
+            128,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "408f2cc7-5712-48b0-9eed-68f5c06e439b",
+            "name": "images.image_1",
+            "type": "IMAGE",
+            "linkIds": [
+              176
+            ],
+            "localized_name": "image_1",
+            "shape": 7,
+            "pos": [
+              -1701.208984375,
+              4294
+            ]
+          },
+          {
+            "id": "22d50a21-209b-4643-9888-7d2e88c766b9",
+            "name": "images.image_2",
+            "type": "IMAGE",
+            "linkIds": [
+              179
+            ],
+            "label": "image_2",
+            "pos": [
+              -1701.208984375,
+              4314
+            ]
+          },
+          {
+            "id": "4257d9d7-c2d5-43ed-9185-ee024155098f",
+            "name": "images.image_3",
+            "type": "IMAGE",
+            "linkIds": [
+              180
+            ],
+            "label": "image_3",
+            "pos": [
+              -1701.208984375,
+              4334
+            ]
+          },
+          {
+            "id": "21a06ccc-d949-46e3-8cf7-961d5de4893e",
+            "name": "images.image_4",
+            "type": "IMAGE",
+            "linkIds": [
+              181
+            ],
+            "label": "image_4",
+            "pos": [
+              -1701.208984375,
+              4354
+            ]
+          },
+          {
+            "id": "8264a1ad-b10b-4ed4-ae4d-f1de1d400433",
+            "name": "images.image_5",
+            "type": "IMAGE",
+            "linkIds": [
+              182
+            ],
+            "label": "image_5",
+            "pos": [
+              -1701.208984375,
+              4374
+            ]
+          },
+          {
+            "id": "9d06ea6b-b7c0-4f0d-8030-65eb98738bdb",
+            "name": "images.image_6",
+            "type": "IMAGE",
+            "linkIds": [
+              183
+            ],
+            "label": "image_6",
+            "pos": [
+              -1701.208984375,
+              4394
+            ]
+          },
+          {
+            "id": "5c9dced9-5396-4a9d-aab1-698b074cd9e8",
+            "name": "images.image_7",
+            "type": "IMAGE",
+            "linkIds": [
+              186
+            ],
+            "label": "image_7",
+            "pos": [
+              -1701.208984375,
+              4414
+            ]
+          },
+          {
+            "id": "1cbc3df5-2d4d-4d4a-a38c-f5203c149432",
+            "name": "images.image_8",
+            "type": "IMAGE",
+            "linkIds": [
+              187
+            ],
+            "label": "image_8",
+            "pos": [
+              -1701.208984375,
+              4434
+            ]
+          },
+          {
+            "id": "961d7784-231c-4883-a139-f29aae4d7456",
+            "name": "prompt",
+            "type": "STRING",
+            "linkIds": [
+              189
+            ],
+            "pos": [
+              -1701.208984375,
+              4454
+            ]
+          },
+          {
+            "id": "34314f99-6aca-4220-a8b5-3183de312e9a",
+            "name": "value",
+            "type": "INT",
+            "linkIds": [
+              191
+            ],
+            "label": "width",
+            "pos": [
+              -1701.208984375,
+              4474
+            ]
+          },
+          {
+            "id": "25c60db8-8800-47cc-8cef-0854bdcb17a4",
+            "name": "value_1",
+            "type": "INT",
+            "linkIds": [
+              192
+            ],
+            "label": "height",
+            "pos": [
+              -1701.208984375,
+              4494
+            ]
+          },
+          {
+            "id": "36ce6d7a-d857-46c3-b64f-185400f24608",
+            "name": "noise_seed",
+            "type": "INT",
+            "linkIds": [
+              193
+            ],
+            "pos": [
+              -1701.208984375,
+              4514
+            ]
+          },
+          {
+            "id": "5c0cb8df-1ba1-4a71-b902-6e58e199a88a",
+            "name": "scheduler",
+            "type": "COMBO",
+            "linkIds": [
+              195
+            ],
+            "pos": [
+              -1701.208984375,
+              4534
+            ]
+          },
+          {
+            "id": "79fe53b1-fd35-4588-b2b6-f2cad2871cd6",
+            "name": "steps",
+            "type": "INT",
+            "linkIds": [
+              196
+            ],
+            "pos": [
+              -1701.208984375,
+              4554
+            ]
+          },
+          {
+            "id": "a0b71631-41f8-46e0-b99d-9b09d8377077",
+            "name": "unet_name",
+            "type": "COMBO",
+            "linkIds": [
+              200
+            ],
+            "pos": [
+              -1701.208984375,
+              4574
+            ]
+          },
+          {
+            "id": "a053ff7b-b9e0-4f8b-b360-a1def0a8be56",
+            "name": "vae_name",
+            "type": "COMBO",
+            "linkIds": [
+              201
+            ],
+            "pos": [
+              -1701.208984375,
+              4594
+            ]
+          },
+          {
+            "id": "98a8b756-ad95-438c-8642-b3d3954b8062",
+            "name": "type",
+            "type": "COMBO",
+            "linkIds": [
+              202
+            ],
+            "pos": [
+              -1701.208984375,
+              4614
+            ]
+          },
+          {
+            "id": "aa159b85-8fdb-4529-b846-a3831305f77f",
+            "name": "attention_1",
+            "type": "COMBO",
+            "linkIds": [
+              203
+            ],
+            "label": "model_attention_backend",
+            "pos": [
+              -1701.208984375,
+              4634
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "4ed7b8dc-e4c2-403f-9f02-efe7ea678388",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              127
+            ],
+            "localized_name": "IMAGE",
+            "pos": [
+              1104,
+              4415
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 1,
+            "type": "UNETLoader",
+            "pos": [
+              -1410,
+              4080
+            ],
+            "size": [
+              470,
+              90
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "unet_name",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 200
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  142
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "ming_image_0.2_design_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Ming-Image/resolve/main/diffusion_models/ming_image_0.2_design_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ],
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "ming_image_0.2_design_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "ming_image_0.2_design_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 14,
+            "type": "VAELoader",
+            "pos": [
+              -1410,
+              4240
+            ],
+            "size": [
+              470,
+              70
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "vae_name",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 201
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  21,
+                  185
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "ming_image_vae_bf16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Ming-Image/resolve/main/vae/ming_image_vae_bf16.safetensors",
+                  "directory": "vae"
+                }
+              ],
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "ming_image_vae_bf16.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "ming_image_vae_bf16.safetensors"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 57,
+            "type": "TextEncodeMingImageEdit",
+            "pos": [
+              -820,
+              4090
+            ],
+            "size": [
+              380,
+              430
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip",
+                "name": "clip",
+                "type": "CLIP",
+                "link": 123
+              },
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": 189
+              },
+              {
+                "localized_name": "image_1",
+                "name": "images.image_1",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 176
+              },
+              {
+                "localized_name": "image_2",
+                "name": "images.image_2",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 179
+              },
+              {
+                "localized_name": "image_3",
+                "name": "images.image_3",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 180
+              },
+              {
+                "localized_name": "image_4",
+                "name": "images.image_4",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 181
+              },
+              {
+                "localized_name": "image_5",
+                "name": "images.image_5",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 182
+              },
+              {
+                "localized_name": "image_6",
+                "name": "images.image_6",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 183
+              },
+              {
+                "localized_name": "image_7",
+                "name": "images.image_7",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 186
+              },
+              {
+                "localized_name": "image_8",
+                "name": "images.image_8",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": 187
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "shape": 7,
+                "type": "VAE",
+                "link": 185
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CONDITIONING",
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  164
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "TextEncodeMingImageEdit",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              ""
+            ],
+            "widgets_values_named": {
+              "prompt": ""
+            }
+          },
+          {
+            "id": 23,
+            "type": "CLIPLoader",
+            "pos": [
+              -1410,
+              4380
+            ],
+            "size": [
+              470,
+              120
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "type",
+                "name": "type",
+                "type": "COMBO",
+                "widget": {
+                  "name": "type"
+                },
+                "link": 202
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  123
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Ming-Image/resolve/main/text_encoders/ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+                  "directory": "text_encoders"
+                }
+              ],
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "ming_image_0.2_ling_mini_2.0_w4a8.safetensors",
+              "qwen_image",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name": "ming_image_0.2_ling_mini_2.0_w4a8.safetensors",
+              "type": "qwen_image",
+              "device": "default"
+            },
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 42,
+            "type": "ModelSamplingFlux",
+            "pos": [
+              -320,
+              4320
+            ],
+            "size": [
+              270,
+              130
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 143
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 173
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 175
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  81,
+                  163
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "ModelSamplingFlux",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1.15,
+              0.5,
+              1536,
+              1536
+            ],
+            "widgets_values_named": {
+              "max_shift": 1.15,
+              "base_shift": 0.5,
+              "width": 1536,
+              "height": 1536
+            }
+          },
+          {
+            "id": 68,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              -330,
+              4180
+            ],
+            "size": [
+              270,
+              60
+            ],
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 142
+              },
+              {
+                "localized_name": "backend",
+                "name": "attention",
+                "type": "COMBO",
+                "widget": {
+                  "name": "attention"
+                },
+                "link": 203
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  143
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "ModelAttentionBackend",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            }
+          },
+          {
+            "id": 21,
+            "type": "BasicScheduler",
+            "pos": [
+              30,
+              4470
+            ],
+            "size": [
+              270,
+              120
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 81
+              },
+              {
+                "localized_name": "scheduler",
+                "name": "scheduler",
+                "type": "COMBO",
+                "widget": {
+                  "name": "scheduler"
+                },
+                "link": 195
+              },
+              {
+                "localized_name": "steps",
+                "name": "steps",
+                "type": "INT",
+                "widget": {
+                  "name": "steps"
+                },
+                "link": 196
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "SIGMAS",
+                "name": "SIGMAS",
+                "type": "SIGMAS",
+                "links": [
+                  67
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "BasicScheduler",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              "simple",
+              12,
+              1
+            ],
+            "widgets_values_named": {
+              "scheduler": "simple",
+              "steps": 12,
+              "denoise": 1
+            }
+          },
+          {
+            "id": 26,
+            "type": "RandomNoise",
+            "pos": [
+              30,
+              3990
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "noise_seed",
+                "name": "noise_seed",
+                "type": "INT",
+                "widget": {
+                  "name": "noise_seed"
+                },
+                "link": 193
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "NOISE",
+                "name": "NOISE",
+                "type": "NOISE",
+                "links": [
+                  38
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "RandomNoise",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              56,
+              "randomize"
+            ],
+            "widgets_values_named": {
+              "noise_seed": 56,
+              "control_after_generate": "randomize"
+            }
+          },
+          {
+            "id": 41,
+            "type": "EmptyLatentImage",
+            "pos": [
+              -830,
+              4740
+            ],
+            "size": [
+              270,
+              110
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 172
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 174
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "LATENT",
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  158
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "EmptyLatentImage",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1024,
+              2048,
+              1
+            ],
+            "widgets_values_named": {
+              "width": 1024,
+              "height": 2048,
+              "batch_size": 1
+            },
+            "color": "#323",
+            "bgcolor": "#535"
+          },
+          {
+            "id": 75,
+            "type": "SamplerLCM",
+            "pos": [
+              30,
+              4280
+            ],
+            "size": [
+              270,
+              110
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "SAMPLER",
+                "name": "SAMPLER",
+                "type": "SAMPLER",
+                "links": [
+                  162
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "SamplerLCM",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1.02,
+              1,
+              0
+            ],
+            "widgets_values_named": {
+              "s_noise": 1.02,
+              "s_noise_end": 1,
+              "noise_clip_std": 0
+            }
+          },
+          {
+            "id": 76,
+            "type": "BasicGuider",
+            "pos": [
+              30,
+              4150
+            ],
+            "size": [
+              270,
+              50
+            ],
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 163
+              },
+              {
+                "localized_name": "conditioning",
+                "name": "conditioning",
+                "type": "CONDITIONING",
+                "link": 164
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "GUIDER",
+                "name": "GUIDER",
+                "type": "GUIDER",
+                "links": [
+                  165
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "BasicGuider",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            }
+          },
+          {
+            "id": 78,
+            "type": "PrimitiveInt",
+            "pos": [
+              -1410,
+              4700
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 191
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  172,
+                  173
+                ]
+              }
+            ],
+            "title": "Int (Width)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "PrimitiveInt",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1024,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 1024,
+              "control_after_generate": "fixed"
+            }
+          },
+          {
+            "id": 79,
+            "type": "PrimitiveInt",
+            "pos": [
+              -1410,
+              4830
+            ],
+            "size": [
+              270,
+              90
+            ],
+            "flags": {},
+            "order": 14,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 192
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  174,
+                  175
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "PrimitiveInt",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "widgets_values": [
+              1024,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 1024,
+              "control_after_generate": "fixed"
+            }
+          },
+          {
+            "id": 3,
+            "type": "SamplerCustomAdvanced",
+            "pos": [
+              390,
+              3990
+            ],
+            "size": [
+              310,
+              420
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "noise",
+                "name": "noise",
+                "type": "NOISE",
+                "link": 38
+              },
+              {
+                "localized_name": "guider",
+                "name": "guider",
+                "type": "GUIDER",
+                "link": 165
+              },
+              {
+                "localized_name": "sampler",
+                "name": "sampler",
+                "type": "SAMPLER",
+                "link": 162
+              },
+              {
+                "localized_name": "sigmas",
+                "name": "sigmas",
+                "type": "SIGMAS",
+                "link": 67
+              },
+              {
+                "localized_name": "latent_image",
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 158
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "LATENT",
+                "links": [
+                  159
+                ]
+              },
+              {
+                "localized_name": "denoised_output",
+                "name": "denoised_output",
+                "type": "LATENT",
+                "links": null
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "SamplerCustomAdvanced",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            }
+          },
+          {
+            "id": 15,
+            "type": "VAEDecode",
+            "pos": [
+              790,
+              3990
+            ],
+            "size": [
+              230,
+              60
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "samples",
+                "name": "samples",
+                "type": "LATENT",
+                "link": 159
+              },
+              {
+                "localized_name": "vae",
+                "name": "vae",
+                "type": "VAE",
+                "link": 21
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  127
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.0",
+              "Node name for S&R": "VAEDecode",
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.8",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          }
+        ],
+        "groups": [
+          {
+            "id": 2,
+            "title": "Conditioning",
+            "bounding": [
+              -900,
+              3920,
+              530,
+              680
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 3,
+            "title": "Models",
+            "bounding": [
+              -1420,
+              3920,
+              490,
+              680
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 4,
+            "title": "Size",
+            "bounding": [
+              -1420,
+              4630,
+              1050,
+              300
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          },
+          {
+            "id": 1,
+            "title": "Sampling",
+            "bounding": [
+              -340,
+              3920,
+              1070,
+              680
+            ],
+            "color": "#3f789e",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 143,
+            "origin_id": 68,
+            "origin_slot": 0,
+            "target_id": 42,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 142,
+            "origin_id": 1,
+            "origin_slot": 0,
+            "target_id": 68,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 81,
+            "origin_id": 42,
+            "origin_slot": 0,
+            "target_id": 21,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 172,
+            "origin_id": 78,
+            "origin_slot": 0,
+            "target_id": 41,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 174,
+            "origin_id": 79,
+            "origin_slot": 0,
+            "target_id": 41,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 163,
+            "origin_id": 42,
+            "origin_slot": 0,
+            "target_id": 76,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 164,
+            "origin_id": 57,
+            "origin_slot": 0,
+            "target_id": 76,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 38,
+            "origin_id": 26,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 0,
+            "type": "NOISE"
+          },
+          {
+            "id": 165,
+            "origin_id": 76,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 1,
+            "type": "GUIDER"
+          },
+          {
+            "id": 162,
+            "origin_id": 75,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 2,
+            "type": "SAMPLER"
+          },
+          {
+            "id": 67,
+            "origin_id": 21,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 3,
+            "type": "SIGMAS"
+          },
+          {
+            "id": 158,
+            "origin_id": 41,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 4,
+            "type": "LATENT"
+          },
+          {
+            "id": 159,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": 15,
+            "target_slot": 0,
+            "type": "LATENT"
+          },
+          {
+            "id": 21,
+            "origin_id": 14,
+            "origin_slot": 0,
+            "target_id": 15,
+            "target_slot": 1,
+            "type": "VAE"
+          },
+          {
+            "id": 127,
+            "origin_id": 15,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 191,
+            "origin_id": -10,
+            "origin_slot": 9,
+            "target_id": 78,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 192,
+            "origin_id": -10,
+            "origin_slot": 10,
+            "target_id": 79,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 193,
+            "origin_id": -10,
+            "origin_slot": 11,
+            "target_id": 26,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 195,
+            "origin_id": -10,
+            "origin_slot": 12,
+            "target_id": 21,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 196,
+            "origin_id": -10,
+            "origin_slot": 13,
+            "target_id": 21,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 200,
+            "origin_id": -10,
+            "origin_slot": 14,
+            "target_id": 1,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 201,
+            "origin_id": -10,
+            "origin_slot": 15,
+            "target_id": 14,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 203,
+            "origin_id": -10,
+            "origin_slot": 17,
+            "target_id": 68,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 202,
+            "origin_id": -10,
+            "origin_slot": 16,
+            "target_id": 23,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 173,
+            "origin_id": 78,
+            "origin_slot": 0,
+            "target_id": 42,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 175,
+            "origin_id": 79,
+            "origin_slot": 0,
+            "target_id": 42,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 123,
+            "origin_id": 23,
+            "origin_slot": 0,
+            "target_id": 57,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 189,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 57,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 176,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 57,
+            "target_slot": 2,
+            "type": "IMAGE"
+          },
+          {
+            "id": 179,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 57,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 180,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 57,
+            "target_slot": 4,
+            "type": "IMAGE"
+          },
+          {
+            "id": 181,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 57,
+            "target_slot": 5,
+            "type": "IMAGE"
+          },
+          {
+            "id": 182,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 57,
+            "target_slot": 6,
+            "type": "IMAGE"
+          },
+          {
+            "id": 183,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 57,
+            "target_slot": 7,
+            "type": "IMAGE"
+          },
+          {
+            "id": 186,
+            "origin_id": -10,
+            "origin_slot": 6,
+            "target_id": 57,
+            "target_slot": 8,
+            "type": "IMAGE"
+          },
+          {
+            "id": 187,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 57,
+            "target_slot": 9,
+            "type": "IMAGE"
+          },
+          {
+            "id": 185,
+            "origin_id": 14,
+            "origin_slot": 0,
+            "target_id": 57,
+            "target_slot": 10,
+            "type": "VAE"
+          }
+        ],
+        "extra": {
+          "ue_links": [],
+          "links_added_by_ue": []
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.3039347784242257,
+      "offset": [
+        -12.50687911158218,
+        -4194.219066151886
+      ]
+    },
+    "frontendVersion": "1.60.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "ue_links": [],
+    "links_added_by_ue": []
+  },
+  "version": 0.4,
+  "seed_widgets": {
+    "80": 3
+  }
+}
