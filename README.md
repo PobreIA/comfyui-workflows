@@ -13,6 +13,8 @@ Flujos de Trabajo para ComfyUI altamente optimizados para GPUs de 4GB, 6GB y 8GB
 
 | Workflow | Descripción | Requisitos VRAM | Tutorial |
 | :--- | :--- | :--- | :--- |
+| **MING Image 0.2** | Genera imágenes desde 2 MP con calidad excelente (w6a8) | 4GB | [📖 Video YT](https://www.youtube.com/watch?v=4jTb4-J8v2U) |
+| **MING Image 0.2 Edit** | Edita imágenes con el mejor modelo actual (w6a8) | 4GB | [📖 Video YT](https://www.youtube.com/watch?v=4jTb4-J8v2U) |
 | **Minimax H3 Image** | Genera imagen hasta en 16 Megapixeles con solo 6 pasos! (W4A8) | 6GB | [📖 Video YT](https://www.youtube.com/watch?v=SZS44oeKoWU) |
 | **Minimax H3 Image Edit** | Edita imagen hasta en 16 Megapixeles, workflow super optimizado (W4A8) | 6GB | [📖 Video YT](https://www.youtube.com/watch?v=SZS44oeKoWU) |
 | **Minimax H3 8 Steps w6a8** | Genera video ultra rápido, workflow super optimizado (W6A8) | 6GB | [📖 Video YT](https://www.youtube.com/watch?v=IPU7erLA19U) |
@@ -51,7 +53,8 @@ A continuación encuentra los enlaces de descarga directa para los modelos y her
 * **FIBO 2 Edit Turbo (GGUF/W4A8):** [HuggingFace - realrebelai/Fibo-2.0_GGUFs](https://huggingface.co/realrebelai/Fibo-2.0_GGUFs/tree/main)
 * **MINIMAX H3 PRISM_DMAD_PDMD (W6A8):** [HuggingFace - OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM](https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM)
 * **MINIMAX H3 TriPRISM TurboFusion (W6A8):** [HuggingFace - OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion/tree/main)
-* **MINIMAX H3 Image (W4A8):** [HuggingFace - Comfy-Org/MiniMax-H3-Image](https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main/diffusion_models) 
+* **MINIMAX H3 Image (W4A8):** [HuggingFace - Comfy-Org/MiniMax-H3-Image](https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main/diffusion_models)
+* **MING Image 0.2 Design (GGUF/W4A8/W6A8):** [HuggingFace - realrebelai/Ming-Image-Design-0.2_GGUFs](https://huggingface.co/realrebelai/Ming-Image-Design-0.2_GGUFs/tree/main) 
 
 ### 📝 Text Encoders & LLMs
 * **Qwen 3 4B (GGUF):** [HuggingFace - Qwen/Qwen3-4B-GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF)
@@ -62,6 +65,7 @@ A continuación encuentra los enlaces de descarga directa para los modelos y her
 * **Ollama (Prompts locales):** [Ollama Official Download](https://ollama.com/download/windows)
 * **Qwen 3 VL 32B Minimax H3 (NVFP4):** [HuggingFace - Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders/)
 * **Qwen 3 VL 32B Minimax H3 (W4A8):** [HuggingFace - Winnougan/MiniMax-H3-INT4_Convrot_ComfyUI](https://huggingface.co/Winnougan/MiniMax-H3-INT4_Convrot_ComfyUI/tree/main)
+* **MING Image Ling 2.0 (W4A8):** [HuggingFace - Comfy-Org/Ming-Image](https://huggingface.co/Comfy-Org/Ming-Image/tree/main/text_encoders)
 
 ### 🎨 VAE, LoRA & ControlNet
 * **VAE Flux (ae.safetensors):** [HuggingFace - Comfy-Org/flux2-dev](https://huggingface.co/Comfy-Org/flux2-dev)
@@ -70,6 +74,7 @@ A continuación encuentra los enlaces de descarga directa para los modelos y her
 * **Texture Fix VAE for Qwen Image 2.1:** [HuggingFace - madebyollin/texture-fix-vae-for-qwen-image-2.1 ](https://huggingface.co/madebyollin/texture-fix-vae-for-qwen-image-2.1/tree/main)
 * **Wan 2.1:** [HuggingFace - Comfy-Org/Wan-2.1](https://huggingface.co/Comfy-Org/Wan-2.1/tree/main/split_files/vae)
 * **Minimax H3 Audio/Video:** [HuggingFace - Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/vae)
+* **MING Image:** [HuggingFace - Comfy-Org/Ming-Image](https://huggingface.co/Comfy-Org/Ming-Image/tree/main/vae)
 
 ### 🚀 Upscale, Audio & LipSync
 * **SeedVR2 (Super Resolución / Upscale GGUF):** [HuggingFace - cmeka/SeedVR2-GGUF](https://huggingface.co/cmeka/SeedVR2-GGUF)
